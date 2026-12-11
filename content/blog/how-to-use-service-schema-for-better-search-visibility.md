@@ -1,7 +1,7 @@
 ---
 title: How to Use Service Schema for Better Search Visibility
 slug: schema-for-services-search-visibility
-focus_keyword: Service Schema
+focus_keyword: schema for services
 description: Learn how schema for services helps search engines understand business offerings and supports SEO, AEO, GEO, and better search visibility.
 date: 2026-12-11
 updated: ''
@@ -10,6 +10,7 @@ author_url: https://seoschemamarkup.com
 image: /assets/img/blog/Schema-for-Services.jpg
 tags:
   - Service Schema
+  - schema for services
 rating_value: 5
 rating_count: 154
 best_rating: 5
