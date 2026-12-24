@@ -6,6 +6,9 @@ All notable changes to this project. Newest first. Agents: **append an entry her
 
 ## [Unreleased]
 
+### Fixed
+- **Google Analytics (`G-BH4SQWGG1K`) on every public page, 2026-12-24.** The tag was only on the homepage. Added it to `tools/chrome.js` (generators, guides, blog) and directly to the existing HTML pages. `/admin/` (the CMS) is excluded.
+
 ### Added
 - **Yandex Webmaster verification meta tag, 2026-12-03.** Added `yandex-verification` to the `<head>` of the hand-written homepage (`index.html`).
 - **Per-post follow/nofollow toggle for internal blog links, 2026-11-26.** New CMS toggle "Nofollow internal links" (`internal_links_nofollow`, off by default) in `admin/config.yml`. `tools/build-blog.js` applies it to internal links in the post body only: off means no `nofollow` (dofollow), on adds `rel="nofollow"`. External links are unchanged. All 32 existing posts set to `false`. Also fixed underscores in link URLs / `target="_blank"` being parsed as italics, which broke a link in two posts.
