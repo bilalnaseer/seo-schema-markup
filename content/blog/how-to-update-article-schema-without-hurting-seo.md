@@ -16,14 +16,6 @@ best_rating: 5
 internal_links_nofollow: false
 ---
 
-**Primary keyword:** Article schema dateModified Google SEO
-
-**Secondary keywords:** Google January 2027 core update freshness, does changing dateModified in schema help SEO, datePublished vs dateModified JSON-LD Google, fake freshness SEO Google quality rater guidelines, ISO 8601 dateModified schema
-
-**URL Slug:** /blog/article-schema-datemodified-google-freshness-update
-
-***
-
 Every December 31, WordPress teams and content managers face the same temptation: replace "2026" with "2027" in old article titles and automatically push dateModified forward. But Google's December 16, 2026 preannouncement of the January 2027 Core Update makes accuracy more important than ever. Just six days earlier, Google's updated Search Quality Rater Guidelines introduced Section 9.4, which explicitly identifies fake dates that make old content appear new. The lesson is simple: a newer timestamp cannot replace meaningful content improvements.
 
 ## **Quick Answer: Does Changing dateModified in Article Schema Help SEO in 2027?**
