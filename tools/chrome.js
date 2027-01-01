@@ -30,6 +30,7 @@ function nav() {
           <a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a>
           <a href="/event-schema-generator/">Event Schema</a>
           <a href="/review-schema-generator/">Review Schema</a>
+          <a href="/video-schema-generator/">Video Schema</a>
         </div>
       </div>
       <div class="dropdown">
@@ -66,11 +67,8 @@ function footer() {
         <div class="footer-badges">
           <span class="footer-badges-label">Featured on</span>
           <div class="footer-badge-row">
-            <a href="https://thesaasdir.com/product/your-product?ref=badge" rel="dofollow" class="footer-badge">
-              <img src="https://thesaasdir.com/badge/your-product.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
-            </a>
-            <a href="https://fazier.com" target="_blank" rel="noopener" class="footer-badge">
-              <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&amp;theme=light" alt="Featured on Fazier" width="186" height="44" loading="lazy" decoding="async">
+            <a href="https://thesaasdir.com/product/seo-schema-markup/" rel="dofollow" class="footer-badge">
+              <img src="https://thesaasdir.com/badge/seo-schema-markup.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
             </a>
             <a href="https://startupfa.me/s/seo-schema-markup?utm_source=seoschemamarkup.com" target="_blank" rel="noopener" class="footer-badge">
               <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="SEO Schema Markup - Featured on Startup Fame" width="224" height="36" loading="lazy" decoding="async">
@@ -90,6 +88,7 @@ function footer() {
           <li><a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a></li>
           <li><a href="/event-schema-generator/">Event Schema</a></li>
           <li><a href="/review-schema-generator/">Review Schema</a></li>
+          <li><a href="/video-schema-generator/">Video Schema</a></li>
         </ul>
       </div>
       <div>
@@ -116,7 +115,7 @@ function footer() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 SEO Schema Markup · MIT License</span>
+      <span>© 2027 SEO Schema Markup · MIT License</span>
       <span>Made with care by <a href="https://websensepro.com">WebSensePro</a></span>
     </div>
   </div>
@@ -137,6 +136,7 @@ function head(p, extraJsonLd) {
 
   gtag('config', 'G-BH4SQWGG1K');
 </script>
+<script defer src="/assets/js/analytics-events.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${p.title}</title>

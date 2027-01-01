@@ -49,7 +49,7 @@ Key benefits include:
 
 Schema markup alone cannot ensure improved search rankings or special search result features, but it can help search engines interpret your website's content more effectively. It works best alongside useful content, accurate property details, and sound technical SEO.
 
-Learn more through our guide to[ how to boost SEO using schema markup](https://seoschemamarkup.com/blog/how-to-boost-seo-using-schema/?utm_source=chatgpt.com).
+Learn more through our guide to[ how to boost SEO using schema markup](https://seoschemamarkup.com/blog/how-to-boost-seo-using-schema/).
 
 ## **Essential Schema Types for Commercial Real Estate**
 

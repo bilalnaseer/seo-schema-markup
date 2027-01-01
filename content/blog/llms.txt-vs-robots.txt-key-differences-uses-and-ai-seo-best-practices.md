@@ -115,7 +115,7 @@ Once uploaded, check that it is accessible at https://yourdomain.com/llms.txt.
 
 Also maintain your robots.txt file separately, and review it whenever your website structure or crawler policies change.
 
-For additional technical improvements, read our guides on[ how to add schema markup](https://seoschemamarkup.com/how-to-add-schema-markup/?utm_source=chatgpt.com) and[ JSON-LD for structured data](https://seoschemamarkup.com/json-ld/).
+For additional technical improvements, read our guides on[ how to add schema markup](https://seoschemamarkup.com/how-to-add-schema-markup/) and[ JSON-LD for structured data](https://seoschemamarkup.com/json-ld/).
 
 ## **6. Common AI Crawler Configuration Mistakes**
 

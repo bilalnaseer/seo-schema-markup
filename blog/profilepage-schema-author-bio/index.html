@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BH4SQWGG1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BH4SQWGG1K');
+</script>
+<script defer src="/assets/js/analytics-events.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Add ProfilePage Schema to an Author Bio</title>
+<meta name="description" content="Learn how to add ProfilePage schema to author bios, connect article bylines, and validate structured data with practical JSON-LD examples.">
+<link rel="canonical" href="https://seoschemamarkup.com/blog/profilepage-schema-author-bio/">
+<meta name="theme-color" content="#5b6cff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Schema Markup">
+<meta property="og:title" content="How to Add ProfilePage Schema to an Author Bio">
+<meta property="og:description" content="Learn how to add ProfilePage schema to author bios, connect article bylines, and validate structured data with practical JSON-LD examples.">
+<meta property="og:url" content="https://seoschemamarkup.com/blog/profilepage-schema-author-bio/">
+<meta property="og:image" content="https://seoschemamarkup.com/assets/img/blog/profilepage-schema-author-bio.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Add ProfilePage Schema to an Author Bio">
+<meta name="twitter:description" content="Learn how to add ProfilePage schema to author bios, connect article bylines, and validate structured data with practical JSON-LD examples.">
+<meta name="twitter:image" content="https://seoschemamarkup.com/assets/img/blog/profilepage-schema-author-bio.jpeg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preload" href="/assets/css/main.css" as="style">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://seoschemamarkup.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://seoschemamarkup.com/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "How to Add ProfilePage Schema to an Author Bio", "item": "https://seoschemamarkup.com/blog/profilepage-schema-author-bio/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWorkSeries",
+  "name": "How to Add ProfilePage Schema to an Author Bio",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "216",
+    "bestRating": "5"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b6cff"/><path d="M9 11h14M9 16h14M9 21h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg> SEO Schema Markup</a>
+    <div class="nav-spacer"></div>
+    <div class="nav-links" id="navLinks">
+      <a href="/schema-markup-validator/">Validator</a>
+      <div class="dropdown">
+        <button aria-haspopup="true" aria-expanded="false">Generators ▾</button>
+        <div class="dropdown-menu">
+          <a href="/faq-schema-generator/">FAQ Schema</a>
+          <a href="/product-schema-generator/">Product Schema</a>
+          <a href="/shopify-product-schema-generator/">Shopify Product Schema</a>
+          <a href="/article-schema-generator/">Article Schema</a>
+          <a href="/local-business-schema-generator/">Local Business Schema</a>
+          <a href="/organization-schema-generator/">Organization Schema</a>
+          <a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a>
+          <a href="/event-schema-generator/">Event Schema</a>
+          <a href="/review-schema-generator/">Review Schema</a>
+          <a href="/video-schema-generator/">Video Schema</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button aria-haspopup="true" aria-expanded="false">Guides ▾</button>
+        <div class="dropdown-menu">
+          <a href="/what-is-schema-markup/">What is Schema Markup</a>
+          <a href="/types-of-schema-markup/">Types of Schema Markup</a>
+          <a href="/how-to-add-schema-markup/">How to Add Schema Markup</a>
+          <a href="/json-ld/">What is JSON-LD</a>
+          <a href="/aggregaterating-schema/">AggregateRating Schema</a>
+          <a href="/shopify-schema-markup/">Shopify Schema Markup</a>
+          <a href="/wordpress-schema-markup/">WordPress Schema Markup</a>
+        </div>
+      </div>
+      <a href="/blog/">Blog</a>
+      <a href="https://freelocalseoaudit.com/" target="_blank" rel="noopener">Local SEO Audit Tool</a>
+    </div>
+    <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="nav-toggle" aria-label="Open menu" aria-controls="navLinks">☰</button>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › How to Add ProfilePage Schema to an Author Bio</nav>
+    <article class="prose blog-post">
+      <h1>How to Add ProfilePage Schema to an Author Bio</h1>
+      <p class="post-meta muted"><time datetime="2026-12-18T00:00:00.000Z">December 18, 2026</time> · <span>by <a href="https://seoschemamarkup.com">seoschemamarkup-admin</a></span> · <span>Updated December 18, 2026</span></p>
+      <p class="post-rating" aria-label="Rated 4.8 out of 5"><span class="post-rating-star" aria-hidden="true">★</span> <strong>4.8</strong> <span class="muted">/ 5 · 216 ratings</span></p>
+      <p><a class="btn btn-primary" href="/article-schema-generator/" data-tool-cta>Try the free Article Schema Generator →</a></p>
+      <img class="post-cover" src="/assets/img/blog/profilepage-schema-author-bio.jpeg" alt="How to Add ProfilePage Schema to an Author Bio" loading="eager">
+      <p>Click a byline on your website. If it opens a page with the writer’s name, a biography and links to their work, you have a good candidate for ProfilePage schema. If it opens a list of posts credited to “Admin,” start by fixing the destination.</p>
+<p><strong>ProfilePage schema is a structured data type that helps search engines understand the individual or organization featured on a dedicated profile page.</strong> It allows website owners to communicate information about an author’s identity, professional background and published work.</p>
+<p>To implement ProfilePage schema for an author, set mainEntity to the Person the page describes. On each article, use author.url to point readers and search engines back to that biography.</p>
+<p>The two pages serve different purposes, and the connection between them is worth testing.</p>
+<h2><strong>Which Pages Qualify for ProfilePage Schema?</strong></h2>
+<p><a href="https://developers.google.com/search/docs/appearance/structured-data/profile-page" rel="noopener" target="_blank">Google’s profile page guidelines</a> focus on pages about a single person or organization affiliated with the website.</p>
+<p>For a publication, the most useful question is whether a reader can tell whose profile they have opened.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th><strong>Page Type</strong></th><th><strong>Recommended Schema Approach</strong></th></tr></thead>
+  <tbody>
+    <tr><td>Staff writer’s biography and recent articles</td><td>ProfilePage with Person as mainEntity</td></tr>
+    <tr><td>Employee profile page</td><td>ProfilePage with Person as mainEntity</td></tr>
+    <tr><td>Staff directory with multiple profiles</td><td>Link to individual biographies from the directory</td></tr>
+    <tr><td>Article with a short author biography</td><td>Use the article’s author property</td></tr>
+    <tr><td>Company profile on a community platform</td><td>ProfilePage with Organization as mainEntity when eligible</td></tr>
+    <tr><td>Personal blog’s About Me page</td><td>ProfilePage when focused on one individual</td></tr>
+  </tbody>
+</table></div>
+<p>A news story about a visiting musician is still a story. Even if it includes a full biography, the musician’s appearance in the article doesn’t establish an affiliation with the publication.</p>
+<h2><strong>Step 1. Choose One Public Author Bio URL</strong></h2>
+<p>Imagine an editor named Maya Chen writes for a design magazine. Her author byline links to /author/maya/, but the staff directory sends readers to /team/maya-chen/.</p>
+<p>One page shows her latest articles. The other contains her professional biography.</p>
+<p>Open both pages as a signed-out visitor. Choose the destination that gives readers the best answer to “Who wrote this?”</p>
+<p>For this example, the magazine adds Maya’s recent articles to her staff biography and points its article bylines there.</p>
+<p>A useful author profile should include relevant information such as:</p>
+<ul>
+  <li>Full name</li>
+  <li>Professional photograph</li>
+  <li>Current job title</li>
+  <li>Professional background</li>
+  <li>Areas of expertise</li>
+  <li>Relevant qualifications</li>
+  <li>Links to published articles</li>
+  <li>Verified professional profiles</li>
+</ul>
+<p>Check these details with the writer before publishing. If a field is missing, leave it out until you can confirm it.</p>
+<p>Our <a href="https://seoschemamarkup.com/blog/person-schema/">Person schema guide</a> explains which structured data properties can describe an individual.</p>
+<h2><strong>Step 2. Create ProfilePage Schema Using JSON-LD</strong></h2>
+<p>Once your author biography is complete, you can add structured data that describes the relationship between the profile page and its author.</p>
+<p>Here’s a fictional author profile written in <a href="https://seoschemamarkup.com/json-ld/">JSON-LD structured data</a>.</p>
+<p>Replace the sample URLs and personal details with information displayed on your own website.</p>
+<h3><strong>ProfilePage Schema JSON-LD Example</strong></h3>
+<p>{</p>
+<p>"@context": "https://schema.org",</p>
+<p>"@type": "ProfilePage",</p>
+<p>"@id": "https://example.com/team/maya-chen/#profile",</p>
+<p>"url": "https://example.com/team/maya-chen/",</p>
+<p>"mainEntity": {</p>
+<p>"@type": "Person",</p>
+<p>"@id": "https://example.com/team/maya-chen/#person",</p>
+<p>"name": "Maya Chen",</p>
+<p>"jobTitle": "Design Editor",</p>
+<p>"description": "Maya covers typography and independent publishing.",</p>
+<p>"url": "https://example.com/team/maya-chen/"</p>
+<p>}</p>
+<p>}</p>
+<p>The two identifiers serve different purposes. The identifier ending in #profile identifies the web page, while the identifier ending in #person identifies Maya.</p>
+<p>These suffixes are a naming convention you can choose. If your publishing system already assigns Maya a stable identifier, reuse it.</p>
+<h3><strong>Important ProfilePage Schema Properties</strong></h3>
+<div class="table-wrap"><table>
+  <thead><tr><th><strong>Property</strong></th><th><strong>Purpose</strong></th></tr></thead>
+  <tbody>
+    <tr><td>@type</td><td>Identifies the structured data type</td></tr>
+    <tr><td>@id</td><td>Provides a consistent entity identifier</td></tr>
+    <tr><td>mainEntity</td><td>Identifies the primary subject of the profile</td></tr>
+    <tr><td>name</td><td>Specifies the author’s name</td></tr>
+    <tr><td>jobTitle</td><td>Describes the author’s professional role</td></tr>
+    <tr><td>description</td><td>Provides a short professional biography</td></tr>
+    <tr><td>image</td><td>References the author’s profile photograph</td></tr>
+    <tr><td>sameAs</td><td>Connects relevant external identity profiles</td></tr>
+    <tr><td>url</td><td>Identifies the public profile URL</td></tr>
+  </tbody>
+</table></div>
+<p>For Google’s profile page feature, mainEntity is required. Supply the person’s name. When a handle is the only public identity available, Google allows that handle as the name. You can also use alternateName if name is unavailable.</p>
+<h2><strong>Step 3. Connect ProfilePage Schema With Article Bylines</strong></h2>
+<p>Open an article Maya wrote. The visible byline should link to her chosen biography. Then inspect the author property inside the existing Article or BlogPosting markup.</p>
+<p>The following example shows the author field to use inside that object. Merge it with your existing markup to avoid creating a second article record.</p>
+<p>{</p>
+<p>"author": {</p>
+<p>"@type": "Person",</p>
+<p>"@id": "https://example.com/team/maya-chen/#person",</p>
+<p>"name": "Maya Chen",</p>
+<p>"url": "https://example.com/team/maya-chen/"</p>
+<p>}</p>
+<p>}</p>
+<p><a href="https://developers.google.com/search/docs/appearance/structured-data/article" rel="noopener" target="_blank">Google’s article documentation</a> recommends a URL that uniquely identifies the author.</p>
+<p>The magazine homepage would give every writer the same destination. Maya’s biography allows readers to check her background and discover her other published work.</p>
+<p>If your website lacks article structured data, use the <a href="https://seoschemamarkup.com/article-schema-generator/">Article Schema Generator</a> as a starting point.</p>
+<p>Compare its output with any structured data your existing SEO plugin already creates.</p>
+<h2><strong>Step 4. Test Your Author Profile Schema</strong></h2>
+<p>A website template can pass a syntax check while incorrectly assigning every article to the same author.</p>
+<p>Pick another writer, open one of their articles, and repeat the following checks.</p>
+<ol>
+  <li>Follow the visible byline to the second writer’s biography.</li>
+  <li>Compare the article’s author.url with the final address after any redirects.</li>
+  <li>Check that mainEntity.name matches the writer displayed on the profile.</li>
+  <li>Confirm that each writer has a different Person identifier.</li>
+  <li>Verify that every article references the correct author.</li>
+</ol>
+<p>If both profiles identify Maya, check whether the template pulls information from a fixed website administrator account.</p>
+<p>Correct the data source before applying the template to additional authors.</p>
+<h2><strong>How ProfilePage Schema Supports SEO, AEO and GEO</strong></h2>
+<p>Accurate author information helps readers and search systems understand who created a particular piece of content.</p>
+<p>ProfilePage structured data can support several aspects of search optimization.</p>
+<h3><strong>Search Engine Optimization (SEO)</strong></h3>
+<p>Consistent author identifiers and profile URLs help search engines associate published content with its creator.</p>
+<h3><strong>Answer Engine Optimization (AEO)</strong></h3>
+<p>Clear biographies, professional qualifications and relevant areas of expertise provide useful context when search systems interpret content and its sources.</p>
+<h3><strong>Generative Engine Optimization (GEO)</strong></h3>
+<p>Consistent author information across articles, biographies and relevant external profiles can help AI-powered systems distinguish between individuals with similar names.</p>
+<p>Structured data alone cannot guarantee higher rankings, improved E-E-A-T assessments or citations in AI-generated answers. Accurate information and trustworthy content remain essential.</p>
+<h2><strong>Frequently Asked Questions</strong></h2>
+<h3><strong>What is the difference between ProfilePage and Person schema?</strong></h3>
+<p>ProfilePage schema describes the web page containing a profile. Person schema describes the individual featured on that page. Both can work together through the mainEntity property.</p>
+<h3><strong>Can I add ProfilePage schema to WordPress?</strong></h3>
+<p>Yes. You can implement ProfilePage schema through a compatible SEO plugin, custom structured data functionality or your author page template. Check existing markup before adding another implementation.</p>
+<h3><strong>Can an author archive include recent blog posts?</strong></h3>
+<p>Yes. Keep the writer’s identity and biography prominent. A list of recent articles can help readers explore the profile and discover related content.</p>
+<h3><strong>Should dateModified change every time an author publishes?</strong></h3>
+<p>Reserve it for meaningful profile edits, such as a revised biography, updated qualifications or a new professional role. A new article appearing automatically in the recent posts section doesn’t necessarily change the profile information.</p>
+<h3><strong>Does ProfilePage schema improve Google rankings?</strong></h3>
+<p>ProfilePage schema helps Google understand the identity associated with a profile. However, implementing it doesn't guarantee higher rankings or better search results.</p>
+<h3><strong>How do I validate ProfilePage structured data?</strong></h3>
+<p>Check your JSON-LD using the <a href="https://seoschemamarkup.com/schema-markup-validator/">Schema Markup Validator</a> and inspect the published biography using Google’s <a href="https://search.google.com/test/rich-results" rel="noopener" target="_blank">Rich Results Test</a>.</p>
+<p>Then follow the author byline yourself to confirm that readers reach the correct profile.</p>
+<h2><strong>Final Thoughts</strong></h2>
+<p>Implementing ProfilePage schema gives website owners a structured way to connect authors, professional biographies, and published articles.</p>
+<p>Start with an accurate author profile, maintain consistent entity identifiers and connect each article to its respective author. Regularly review your structured data whenever an author’s professional information changes.</p>
+<p>Whether you manage a personal blog, business website, or multi-author publication, accurate author information makes it easier for readers and search engines to understand who is behind your content.</p>
+<p>Use our <strong>free Schema Markup Validator</strong> to check your structured data and identify potential implementation issues before publishing.</p>
+    </article>
+    <div class="ad-slot" data-format="inline" aria-hidden="true"><!-- Reserved ad slot -->Ad space</div>
+    <section class="band">
+      <h2 class="center">Generate your schema markup</h2>
+      <div class="grid">
+        <a class="card" href="/schema-markup-validator/"><h3>Schema Validator</h3><p>Test any JSON-LD.</p></a>
+        <a class="card" href="/faq-schema-generator/"><h3>FAQ Schema</h3><p>FAQ rich results.</p></a>
+        <a class="card" href="/product-schema-generator/"><h3>Product Schema</h3><p>Price &amp; ratings.</p></a>
+        <a class="card" href="/article-schema-generator/"><h3>Article Schema</h3><p>Author &amp; dates.</p></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b6cff"/><path d="M9 11h14M9 16h14M9 21h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg> SEO Schema Markup</a>
+        <p class="footer-about">Free, open-source JSON-LD schema generators and a validator. Built by <a href="https://websensepro.com">WebSensePro</a>.</p>
+        <div class="footer-badges">
+          <span class="footer-badges-label">Featured on</span>
+          <div class="footer-badge-row">
+            <a href="https://thesaasdir.com/product/seo-schema-markup/" rel="dofollow" class="footer-badge">
+              <img src="https://thesaasdir.com/badge/seo-schema-markup.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
+            </a>
+            <a href="https://startupfa.me/s/seo-schema-markup?utm_source=seoschemamarkup.com" target="_blank" rel="noopener" class="footer-badge">
+              <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="SEO Schema Markup - Featured on Startup Fame" width="224" height="36" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>Generators</h4>
+        <ul>
+          <li><a href="/faq-schema-generator/">FAQ Schema</a></li>
+          <li><a href="/product-schema-generator/">Product Schema</a></li>
+          <li><a href="/shopify-product-schema-generator/">Shopify Product Schema</a></li>
+          <li><a href="/article-schema-generator/">Article Schema</a></li>
+          <li><a href="/local-business-schema-generator/">Local Business Schema</a></li>
+          <li><a href="/organization-schema-generator/">Organization Schema</a></li>
+          <li><a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a></li>
+          <li><a href="/event-schema-generator/">Event Schema</a></li>
+          <li><a href="/review-schema-generator/">Review Schema</a></li>
+          <li><a href="/video-schema-generator/">Video Schema</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="/what-is-schema-markup/">What is Schema Markup</a></li>
+          <li><a href="/types-of-schema-markup/">Types of Schema Markup</a></li>
+          <li><a href="/how-to-add-schema-markup/">How to Add Schema Markup</a></li>
+          <li><a href="/json-ld/">What is JSON-LD</a></li>
+          <li><a href="/aggregaterating-schema/">AggregateRating Schema</a></li>
+          <li><a href="/shopify-schema-markup/">Shopify Schema Markup</a></li>
+          <li><a href="/wordpress-schema-markup/">WordPress Schema Markup</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/schema-markup-validator/">Schema Validator</a></li>
+          <li><a href="https://websensepro.com">WebSensePro Agency</a></li>
+          <li><a href="https://m.youtube.com/websensepro">YouTube Channel</a></li>
+          <li><a href="https://github.com/bilalnaseer/seo-schema-markup">GitHub Repo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 SEO Schema Markup · MIT License</span>
+      <span>Made with care by <a href="https://websensepro.com">WebSensePro</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module">import { boot } from '/assets/js/shared.js'; boot();</script>
+</body>
+</html>

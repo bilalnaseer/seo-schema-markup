@@ -6,6 +6,27 @@ All notable changes to this project. Newest first. Agents: **append an entry her
 
 ## [Unreleased]
 
+### Added
+- **Quick generator at the top of the homepage, 2027-01-01** (`assets/js/home-generator.js`): Local Business, Product, Article, Organization. New GA4 event `home_generator_start`.
+
+### Fixed
+- TheSaaSDir footer badge pointed to a placeholder; now links to the real listing, 2027-01-01.
+
+### Changed
+- Removed the Fazier footer badge, set footer copyright to 2027, and added `/video-schema-generator/` to the sitemap (`tools/build-sitemap.js`), 2027-01-01.
+
+### Added
+- **GA4 tool-use events, 2027-01-01.** New `assets/js/analytics-events.js`: `schema_copy`, `schema_download`, `schema_validate`, `blog_tool_click`. A separate file because `*.js` is cached as immutable.
+- **Tool button near the top of every blog post, 2027-01-01.** Chosen by slug (`POST_TOOLS` in `tools/build-blog.js`).
+
+### Changed
+- **Blog `<title>` no longer gets the "— SEO Schema Markup Blog" suffix, 2027-01-01.** CMS title checks updated to match.
+- New titles and descriptions for the GEO vs schema, boost-SEO and top-10-tools posts (page 1 with no clicks), 2027-01-01.
+
+### Fixed
+- `tools/chrome.js` was missing the Video Schema nav and footer link, so rebuilds removed it.
+- Removed `?utm_source=chatgpt.com` from two internal blog links.
+
 ### Fixed
 - **Google Analytics (`G-BH4SQWGG1K`) on every public page, 2026-12-24.** The tag was only on the homepage. Added it to `tools/chrome.js` (generators, guides, blog) and directly to the existing HTML pages. `/admin/` (the CMS) is excluded.
 

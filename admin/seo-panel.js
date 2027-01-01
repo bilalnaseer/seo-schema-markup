@@ -8,7 +8,7 @@
  *
  * Ported from new-websensepro/public/admin/seo-panel.js. The difference here is
  * that this site has no separate meta title / meta description fields:
- * tools/build-blog.js renders `<title>` as `title + TITLE_SUFFIX` and uses the
+ * tools/build-blog.js renders `<title>` as the post title and uses the
  * `description` field as the meta description. So the checks score those two
  * fields, resolved exactly as the builder does.
  *
@@ -27,9 +27,8 @@
  * a save. The field is CMS-only — the builder ignores `focus_keyword`.
  */
 (() => {
-  // Mirrors tools/build-blog.js (`title: \`${p.title} — SEO Schema Markup Blog\``).
-  // Keep in sync if the suffix there changes.
-  const TITLE_SUFFIX = " — SEO Schema Markup Blog";
+  // Mirrors tools/build-blog.js (`title: p.title`). Keep in sync if it changes.
+  const TITLE_SUFFIX = "";
 
   const TITLE_MIN = 50;
   const TITLE_MAX = 60;
@@ -166,14 +165,6 @@
     );
 
     const notes = [];
-    if (title.value)
-      notes.push(
-        "Page title is scored as it ships: your Title plus “" +
-          TITLE_SUFFIX.trim() +
-          "” (" +
-          TITLE_SUFFIX.length +
-          " characters), which the build appends automatically.",
-      );
 
     return { checks, notes };
   };

@@ -18,6 +18,7 @@ const urls = [
   { loc: '/', priority: '1.0' },
   { loc: '/schema-markup-validator/', priority: '0.9' },
   ...generators.map((g) => ({ loc: g.slug, priority: '0.8' })),
+  { loc: '/video-schema-generator/', priority: '0.8' }, // hand-written, not in pages-data
   ...guides.map((g) => ({ loc: g.slug, priority: '0.7' })),
   { loc: '/blog/', priority: '0.7', changefreq: 'weekly' },
   ...posts.map((p) => ({ loc: p.url, priority: '0.6', changefreq: 'weekly', lastmod: postLastmod(p) })),

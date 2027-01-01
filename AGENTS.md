@@ -61,7 +61,11 @@ assets/js/validator-page.js       Wiring for the validator page only.
 assets/js/generators/core.js      Generic form→JSON-LD framework
                                   (mountGenerator(config)).
 assets/js/generators/<type>.js    Per-type config (fields + build()). Thin.
-assets/js/rating.js               Async ratings widget (OPT-IN, v1.1, see §7).
+assets/js/analytics-events.js GA4 tool-use events (schema_copy,
+                                  schema_download, schema_validate,
+                                  blog_tool_click). Loaded via tools/chrome.js
+                                  + the validator and video pages.
+assets/js/rating.js           Async ratings widget (OPT-IN, v1.1, see §7).
 
 functions/api/rating.js           Cloudflare Pages Function for genuine ratings
                                   (KV namespace binding "RATINGS"). OPT-IN.

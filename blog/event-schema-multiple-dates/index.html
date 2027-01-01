@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BH4SQWGG1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BH4SQWGG1K');
+</script>
+<script defer src="/assets/js/analytics-events.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use Event Schema for Multiple Dates</title>
+<meta name="description" content="Learn how to use event schema for multiple dates, recurring events, and multi-day conferences with practical JSON-LD examples and Google guidelines.">
+<link rel="canonical" href="https://seoschemamarkup.com/blog/event-schema-multiple-dates/">
+<meta name="theme-color" content="#5b6cff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Schema Markup">
+<meta property="og:title" content="How to Use Event Schema for Multiple Dates">
+<meta property="og:description" content="Learn how to use event schema for multiple dates, recurring events, and multi-day conferences with practical JSON-LD examples and Google guidelines.">
+<meta property="og:url" content="https://seoschemamarkup.com/blog/event-schema-multiple-dates/">
+<meta property="og:image" content="https://seoschemamarkup.com/assets/img/blog/event-schema-multiple-dates.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Use Event Schema for Multiple Dates">
+<meta name="twitter:description" content="Learn how to use event schema for multiple dates, recurring events, and multi-day conferences with practical JSON-LD examples and Google guidelines.">
+<meta name="twitter:image" content="https://seoschemamarkup.com/assets/img/blog/event-schema-multiple-dates.jpeg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preload" href="/assets/css/main.css" as="style">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://seoschemamarkup.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://seoschemamarkup.com/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "How to Use Event Schema for Multiple Dates", "item": "https://seoschemamarkup.com/blog/event-schema-multiple-dates/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWorkSeries",
+  "name": "How to Use Event Schema for Multiple Dates",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "436",
+    "bestRating": "5"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b6cff"/><path d="M9 11h14M9 16h14M9 21h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg> SEO Schema Markup</a>
+    <div class="nav-spacer"></div>
+    <div class="nav-links" id="navLinks">
+      <a href="/schema-markup-validator/">Validator</a>
+      <div class="dropdown">
+        <button aria-haspopup="true" aria-expanded="false">Generators ▾</button>
+        <div class="dropdown-menu">
+          <a href="/faq-schema-generator/">FAQ Schema</a>
+          <a href="/product-schema-generator/">Product Schema</a>
+          <a href="/shopify-product-schema-generator/">Shopify Product Schema</a>
+          <a href="/article-schema-generator/">Article Schema</a>
+          <a href="/local-business-schema-generator/">Local Business Schema</a>
+          <a href="/organization-schema-generator/">Organization Schema</a>
+          <a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a>
+          <a href="/event-schema-generator/">Event Schema</a>
+          <a href="/review-schema-generator/">Review Schema</a>
+          <a href="/video-schema-generator/">Video Schema</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button aria-haspopup="true" aria-expanded="false">Guides ▾</button>
+        <div class="dropdown-menu">
+          <a href="/what-is-schema-markup/">What is Schema Markup</a>
+          <a href="/types-of-schema-markup/">Types of Schema Markup</a>
+          <a href="/how-to-add-schema-markup/">How to Add Schema Markup</a>
+          <a href="/json-ld/">What is JSON-LD</a>
+          <a href="/aggregaterating-schema/">AggregateRating Schema</a>
+          <a href="/shopify-schema-markup/">Shopify Schema Markup</a>
+          <a href="/wordpress-schema-markup/">WordPress Schema Markup</a>
+        </div>
+      </div>
+      <a href="/blog/">Blog</a>
+      <a href="https://freelocalseoaudit.com/" target="_blank" rel="noopener">Local SEO Audit Tool</a>
+    </div>
+    <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="nav-toggle" aria-label="Open menu" aria-controls="navLinks">☰</button>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › How to Use Event Schema for Multiple Dates</nav>
+    <article class="prose blog-post">
+      <h1>How to Use Event Schema for Multiple Dates</h1>
+      <p class="post-meta muted"><time datetime="2026-12-18T00:00:00.000Z">December 18, 2026</time> · <span>by <a href="https://seoschemamarkup.com">seoschemamarkup-admin</a></span> · <span>Updated December 18, 2026</span></p>
+      <p class="post-rating" aria-label="Rated 4.9 out of 5"><span class="post-rating-star" aria-hidden="true">★</span> <strong>4.9</strong> <span class="muted">/ 5 · 436 ratings</span></p>
+      <p><a class="btn btn-primary" href="/event-schema-generator/" data-tool-cta>Try the free Event Schema Generator →</a></p>
+      <img class="post-cover" src="/assets/img/blog/event-schema-multiple-dates.jpeg" alt="How to Use Event Schema for Multiple Dates" loading="eager">
+      <p>A theater sells tickets for Friday and Saturday. A conference sells one pass for Friday and Saturday. Both websites show the same two dates, but they need different event markup.</p>
+<p><strong>Use one Event with a startDate and endDate when a single event spans several days. Give each separately ticketed performance its own URL and Event markup.</strong> For a recurring free workshop, ask whether a visitor can choose a session and attend it independently.</p>
+<p>That distinction determines which pages to build before you write any code.</p>
+<h2><strong>How Many Event Pages Do You Need?</strong></h2>
+<p>Start with the choice a visitor makes at registration. Here’s how four common schedules translate into pages for Google’s event experience.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th><strong>What Visitors Can Book</strong></th><th><strong>Event Detail Pages</strong></th><th><strong>Dates to Mark Up</strong></th></tr></thead>
+  <tbody>
+    <tr><td>One weekend pass for a single festival</td><td>One</td><td>Opening through closing</td></tr>
+    <tr><td>Friday or Saturday theater tickets</td><td>Two</td><td>Each performance’s own times</td></tr>
+    <tr><td>Four independently bookable Saturday classes</td><td>Four</td><td>Each class’s own times</td></tr>
+    <tr><td>One concert with standard and VIP tickets</td><td>One</td><td>The concert’s times, with separate offers</td></tr>
+  </tbody>
+</table></div>
+<p><a href="https://developers.google.com/search/docs/appearance/structured-data/event" rel="noopener" target="_blank">Google’s event guidelines</a> call for a unique detail page focused on each event. A calendar can still help visitors compare dates. Link each calendar entry to the page where someone can confirm the venue, time, and booking details.</p>
+<p>If you’re setting up your first listing, the <a href="https://seoschemamarkup.com/blog/event-schema-markup/">event schema markup guide</a> covers the basic fields. The tricky part is deciding which details change between performances.</p>
+<h2><strong>Example 1. How to Add Schema for a Multi-Day Event</strong></h2>
+<p>Imagine a Chicago printmaking conference that opens Friday, June 11, 2027, at 9 a.m. and closes Saturday at 5 p.m. One registration covers both days. The conference page lists the daily agenda, including an overnight break.</p>
+<p>The following example uses fictional venue details. Replace them with the information visitors can see on your page.</p>
+<h3><strong>Multi-Day Event JSON-LD Example</strong></h3>
+<p>{</p>
+<p>"@context": "https://schema.org",</p>
+<p>"@type": "Event",</p>
+<p>"name": "Chicago Printmaking Conference",</p>
+<p>"startDate": "2027-06-11T09:00:00-05:00",</p>
+<p>"endDate": "2027-06-12T17:00:00-05:00",</p>
+<p>"location": {</p>
+<p>"@type": "Place",</p>
+<p>"name": "Example Arts Hall",</p>
+<p>"address": {</p>
+<p>"@type": "PostalAddress",</p>
+<p>"streetAddress": "120 Example Street",</p>
+<p>"addressLocality": "Chicago",</p>
+<p>"addressRegion": "IL",</p>
+<p>"postalCode": "60601",</p>
+<p>"addressCountry": "US"</p>
+<p>}</p>
+<p>}</p>
+<p>}</p>
+<p>The date range describes the conference as a whole. Leave individual talk times in the visible agenda. If you also sell a stand-alone evening workshop to the public, give that workshop its own listing and booking details.</p>
+<p>Notice the time offset. Chicago observes daylight saving time in June. If your calendar repeats the conference in winter, calculate the offset for the new date and venue. Copying the June offset into a December listing can shift the displayed time by an hour.</p>
+<h2><strong>Example 2. How to Add Event Schema for Multiple Performances</strong></h2>
+<p>Now imagine the same hall hosts a play on both evenings. Each performance runs from 7 to 9 p.m. A customer who buys a Friday ticket cannot use it on Saturday.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th><strong>Field</strong></th><th><strong>Friday Page</strong></th><th><strong>Saturday Page</strong></th></tr></thead>
+  <tbody>
+    <tr><td>Page path</td><td>/shows/june-11/</td><td>/shows/june-12/</td></tr>
+    <tr><td>startDate</td><td>2027-06-11T19:00:00-05:00</td><td>2027-06-12T19:00:00-05:00</td></tr>
+    <tr><td>endDate</td><td>2027-06-11T21:00:00-05:00</td><td>2027-06-12T21:00:00-05:00</td></tr>
+    <tr><td>Booking destination</td><td>Friday performance</td><td>Saturday performance</td></tr>
+  </tbody>
+</table></div>
+<p>Build the first listing in the <a href="https://seoschemamarkup.com/event-schema-generator/">Event Schema Generator</a>. Then create the second listing with its own dates and ticket destination. Keep the actual show title consistent across both pages.</p>
+<p>A single Friday-to-Saturday range would describe a 26-hour event. That quick duration check often reveals a calendar template that selects the earliest start and latest finish across every available performance.</p>
+<h2><strong>What If the Ticket Widget Uses a Dropdown?</strong></h2>
+<p>Choose Saturday, copy the page address and open it in a private browser window. Does Saturday remain selected? Can someone confirm the time before opening the checkout?</p>
+<p>If the page resets to Friday, create a permanent detail URL for each performance. You can reuse one template.</p>
+<p>Load the visible schedule, ticket button and <a href="https://seoschemamarkup.com/json-ld/">JSON-LD structured data</a> from the same performance record.</p>
+<p>Check that each page identifies its own preferred URL instead of pointing every canonical link to the season calendar.</p>
+<h2><strong>How to Update Event Schema When One Date Changes</strong></h2>
+<p>Suppose Friday’s show moves to Sunday while Saturday’s show stays on schedule. Keep the affected listing accessible so anyone with the original link can find the update.</p>
+<h3><strong>1. When the New Date Is Unknown</strong></h3>
+<p>Set eventStatus to https://schema.org/EventPostponed and keep the original startDate.</p>
+<h3><strong>2. When the New Date Is Confirmed</strong></h3>
+<p>Use https://schema.org/EventRescheduled, update both times and record the original start date in previousStartDate.</p>
+<h3><strong>3. When Other Performances Remain Unchanged</strong></h3>
+<p>Leave Saturday’s record alone. Check that a shared template hasn’t copied the change across the series.</p>
+<p>Update the visible notice and checkout at the same time. A valid date in the code won’t help someone holding a ticket for the wrong night.</p>
+<h2><strong>Frequently Asked Questions</strong></h2>
+<h3><strong>Can I use one eventSchedule for a weekly class?</strong></h3>
+<p>Schema.org supports <a href="https://schema.org/eventSchedule" rel="noopener" target="_blank">eventSchedule</a> for repeating patterns. For Google’s event experience, give independently bookable classes individual detail pages with explicit dates. A recurrence rule alone doesn’t provide those pages.</p>
+<h3><strong>What if I know the event date but the time is undecided?</strong></h3>
+<p>Use a date such as 2027-06-11. Avoid entering midnight as a placeholder. Add the actual local time and offset when the organizer confirms them.</p>
+<h3><strong>Can I use multiple Event schema objects on one page?</strong></h3>
+<p>Schema.org allows multiple Event objects on a page. However, Google’s event search experience requires a dedicated URL focused on each individual event. Create separate detail pages for independently bookable performances and link to them from your event calendar.</p>
+<h3><strong>How do I validate event schema for multiple dates?</strong></h3>
+<p>Paste each snippet into the <a href="https://seoschemamarkup.com/schema-markup-validator/">Schema Markup Validator</a>, then test both live URLs in Google’s <a href="https://search.google.com/test/rich-results" rel="noopener" target="_blank">Rich Results Test</a>.</p>
+<p>Compare the detected dates with the ticket a visitor can actually select. A passing test cannot verify that checkout opens on the right performance.</p>
+<h2><strong>Final Thoughts</strong></h2>
+<p>Implementing event schema for multiple dates becomes easier when you understand how visitors register, purchase tickets and attend each event.</p>
+<p>Use a single date range for one continuous multi-day experience and dedicated event pages for independently bookable performances. Accurate dates, consistent booking information and properly implemented structured data help search engines understand your event schedule while making it easier for visitors to find the right listing.</p>
+<p>Use our <strong>free Event Schema Generator</strong> to create your JSON-LD markup and validate each event before publishing.</p>
+    </article>
+    <div class="ad-slot" data-format="inline" aria-hidden="true"><!-- Reserved ad slot -->Ad space</div>
+    <section class="band">
+      <h2 class="center">Generate your schema markup</h2>
+      <div class="grid">
+        <a class="card" href="/schema-markup-validator/"><h3>Schema Validator</h3><p>Test any JSON-LD.</p></a>
+        <a class="card" href="/faq-schema-generator/"><h3>FAQ Schema</h3><p>FAQ rich results.</p></a>
+        <a class="card" href="/product-schema-generator/"><h3>Product Schema</h3><p>Price &amp; ratings.</p></a>
+        <a class="card" href="/article-schema-generator/"><h3>Article Schema</h3><p>Author &amp; dates.</p></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:12px"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b6cff"/><path d="M9 11h14M9 16h14M9 21h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg> SEO Schema Markup</a>
+        <p class="footer-about">Free, open-source JSON-LD schema generators and a validator. Built by <a href="https://websensepro.com">WebSensePro</a>.</p>
+        <div class="footer-badges">
+          <span class="footer-badges-label">Featured on</span>
+          <div class="footer-badge-row">
+            <a href="https://thesaasdir.com/product/seo-schema-markup/" rel="dofollow" class="footer-badge">
+              <img src="https://thesaasdir.com/badge/seo-schema-markup.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
+            </a>
+            <a href="https://startupfa.me/s/seo-schema-markup?utm_source=seoschemamarkup.com" target="_blank" rel="noopener" class="footer-badge">
+              <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="SEO Schema Markup - Featured on Startup Fame" width="224" height="36" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>Generators</h4>
+        <ul>
+          <li><a href="/faq-schema-generator/">FAQ Schema</a></li>
+          <li><a href="/product-schema-generator/">Product Schema</a></li>
+          <li><a href="/shopify-product-schema-generator/">Shopify Product Schema</a></li>
+          <li><a href="/article-schema-generator/">Article Schema</a></li>
+          <li><a href="/local-business-schema-generator/">Local Business Schema</a></li>
+          <li><a href="/organization-schema-generator/">Organization Schema</a></li>
+          <li><a href="/breadcrumb-schema-generator/">Breadcrumb Schema</a></li>
+          <li><a href="/event-schema-generator/">Event Schema</a></li>
+          <li><a href="/review-schema-generator/">Review Schema</a></li>
+          <li><a href="/video-schema-generator/">Video Schema</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="/what-is-schema-markup/">What is Schema Markup</a></li>
+          <li><a href="/types-of-schema-markup/">Types of Schema Markup</a></li>
+          <li><a href="/how-to-add-schema-markup/">How to Add Schema Markup</a></li>
+          <li><a href="/json-ld/">What is JSON-LD</a></li>
+          <li><a href="/aggregaterating-schema/">AggregateRating Schema</a></li>
+          <li><a href="/shopify-schema-markup/">Shopify Schema Markup</a></li>
+          <li><a href="/wordpress-schema-markup/">WordPress Schema Markup</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/schema-markup-validator/">Schema Validator</a></li>
+          <li><a href="https://websensepro.com">WebSensePro Agency</a></li>
+          <li><a href="https://m.youtube.com/websensepro">YouTube Channel</a></li>
+          <li><a href="https://github.com/bilalnaseer/seo-schema-markup">GitHub Repo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 SEO Schema Markup · MIT License</span>
+      <span>Made with care by <a href="https://websensepro.com">WebSensePro</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module">import { boot } from '/assets/js/shared.js'; boot();</script>
+</body>
+</html>

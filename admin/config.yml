@@ -37,12 +37,12 @@ collections:
     summary: "{{title}}  ·  {{date}}"
     sortable_fields: [date, title]
     fields:
-      - { name: title, label: "Title", widget: string, maxlength: 120, hint: "The browser/Google title is this plus ‘ — SEO Schema Markup Blog’ (25 characters) — aim for ~35 here so the whole thing stays under 60." }
+      - { name: title, label: "Title", widget: string, maxlength: 120, hint: "This is also the browser/Google title. Aim for under 60 characters." }
       - { name: slug, label: "Permalink (URL slug)", widget: string, required: false, hint: "Optional. The blog post URL is /blog/<this>/. Paste the title here if you like — it is auto-converted to lowercase with spaces turned into hyphens (e.g. 'My New Post' becomes 'my-new-post'). Leave blank to auto-generate from the title." }
       # --- Focus keyword + live SEO checks ----------------------------------
       # `seo-keyword` is a custom field type registered by admin/seo-panel.js. It
       # renders a plain text input plus a live checklist scoring the page title
-      # (Title + " — SEO Schema Markup Blog", as the build renders it) and the
+      # (the Title, as the build renders it) and the
       # meta description against this keyword. Advisory only — never blocks a
       # save. CMS-only: tools/build-blog.js ignores `focus_keyword`.
       - { name: focus_keyword, label: "Focus keyword", widget: seo-keyword, required: false, hint: "The one search phrase this post should rank for. The checks below update live as you edit the Title and Meta description." }

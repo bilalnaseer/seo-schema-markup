@@ -119,9 +119,9 @@ visit `seoschemamarkup.com/admin`, click **Login with GitHub**, and write posts.
   reports `seo-keyword` as an unknown widget and refuses the config.
 - **Focus keyword checks:** optional per-post `focus_keyword` front matter,
   CMS-only (the build ignores it). The editor scores the page title
-  (Title + " — SEO Schema Markup Blog", as `tools/build-blog.js` renders it)
+  (the Title, as `tools/build-blog.js` renders it)
   and the meta description against the keyword, live, without ever blocking a
-  save. If the title suffix in `tools/build-blog.js` changes, update
+  save. If `tools/build-blog.js` ever adds a title suffix again, set
   `TITLE_SUFFIX` in `admin/seo-panel.js` to match.
 - **Tables in posts:** use **Insert → Table** in the editor toolbar
   (`admin/table-component.js`). Rows are one per line, cells split on `|` or

@@ -350,6 +350,26 @@ function prune(o) {
   return o;
 }
 
+/* ---------------- tool button ----------------
+   Each post links near the top to the tool matching its slug; first match wins.
+   Posts with no matching tool link to the generator list on the homepage. */
+const POST_TOOLS = [
+  [/video/, '/video-schema-generator/', 'Video Schema Generator'],
+  [/organization/, '/organization-schema-generator/', 'Organization Schema Generator'],
+  [/validator|not-showing|missing/, '/schema-markup-validator/', 'Schema Markup Validator'],
+  [/holiday|restaurant|local/, '/local-business-schema-generator/', 'Local Business Schema Generator'],
+  [/event/, '/event-schema-generator/', 'Event Schema Generator'],
+  [/shopify-product/, '/shopify-product-schema-generator/', 'Shopify Product Schema Generator'],
+  [/product|commerce|collection/, '/product-schema-generator/', 'Product Schema Generator'],
+  [/rating|review/, '/review-schema-generator/', 'Review Schema Generator'],
+  [/article|author|person|profilepage|blog-schema/, '/article-schema-generator/', 'Article Schema Generator'],
+];
+function toolButton(p) {
+  const match = POST_TOOLS.find(([re]) => re.test(p.slug));
+  const [href, label] = match ? [match[1], `Try the free ${match[2]}`] : ['/', 'Browse the free schema generators'];
+  return `<p><a class="btn btn-primary" href="${href}" data-tool-cta>${label} →</a></p>`;
+}
+
 /* ---------------- post page ---------------- */
 function postPage(p) {
   const crumbs = breadcrumbJsonLd([
@@ -359,7 +379,7 @@ function postPage(p) {
   ]);
   const meta = {
     slug: p.url,
-    title: `${p.title} — SEO Schema Markup Blog`,
+    title: p.title,
     desc: p.desc || p.title,
     ogType: 'article',
     ogImage: p.image ? SITE + p.image : undefined,
@@ -379,6 +399,7 @@ function postPage(p) {
       <h1>${esc(p.title)}</h1>
       <p class="post-meta muted">${dateLine}</p>
       ${hasRating(p) ? `<p class="post-rating" aria-label="Rated ${esc(p.rating.value)} out of ${esc(p.rating.best !== '' ? p.rating.best : '5')}"><span class="post-rating-star" aria-hidden="true">★</span> <strong>${esc(p.rating.value)}</strong> <span class="muted">/ ${esc(p.rating.best !== '' ? p.rating.best : '5')} · ${esc(p.rating.count)} rating${Number(p.rating.count) === 1 ? '' : 's'}</span></p>` : ''}
+      ${toolButton(p)}
       ${p.image ? `<img class="post-cover" src="${esc(p.image)}" alt="${esc(p.title)}" loading="eager">` : ''}
       ${p.bodyHtml}
     </article>

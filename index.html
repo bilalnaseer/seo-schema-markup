@@ -10,6 +10,7 @@
 
   gtag('config', 'G-BH4SQWGG1K');
 </script>
+<script defer src="/assets/js/analytics-events.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="yandex-verification" content="ed9f096b29d3a65a" />
@@ -116,13 +117,38 @@
 </header>
 
 <main id="main">
-  <section class="hero wrap">
+  <section class="hero wrap" style="padding:36px 0 0">
     <span class="badge">100% Free · No signup · Open source</span>
     <h1>Free Schema Markup Generator &amp; Validator</h1>
-    <p class="lead">Generate clean, Google-ready <strong>JSON-LD structured data</strong> in seconds — then validate any markup against Google's requirements. Pick a schema type to start.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-primary" href="/schema-markup-validator/">Validate my schema</a>
-      <a class="btn btn-ghost" href="/product-schema-generator/">Generate Product schema</a>
+    <p class="lead">Pick a type, fill in a few fields and copy your Google-ready <strong>JSON-LD structured data</strong>. Already have markup? <a href="/schema-markup-validator/">Validate it</a>.</p>
+  </section>
+
+  <section class="wrap" aria-label="Quick schema generator">
+    <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap" role="group" aria-label="Schema type">
+      <button type="button" class="btn btn-sm btn-primary" data-type="LocalBusiness" aria-pressed="true">Local Business</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-type="Product" aria-pressed="false">Product</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-type="Article" aria-pressed="false">Article</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-type="Organization" aria-pressed="false">Organization</button>
+    </div>
+    <div class="tool" style="margin-top:16px">
+      <div class="panel">
+        <form id="quickForm" autocomplete="off">
+          <div class="field"><label for="q_name">Business name</label><input type="text" id="q_name" name="name" placeholder="Joe’s Pizza"></div>
+          <div class="field"><label for="q_street">Street address</label><input type="text" id="q_street" name="street" placeholder="12 Main St"></div>
+          <div class="field"><label for="q_city">City</label><input type="text" id="q_city" name="city" placeholder="Austin"></div>
+          <div class="field"><label for="q_country">Country code</label><input type="text" id="q_country" name="country" placeholder="US"></div>
+          <div class="field"><label for="q_phone">Phone</label><input type="text" id="q_phone" name="phone" placeholder="+1-512-555-0100"></div>
+        </form>
+        <a id="quickFull" href="/local-business-schema-generator/">Add more fields in the full generator →</a>
+      </div>
+      <div class="panel">
+        <div class="output-head">
+          <h2>Your schema code</h2>
+          <button type="button" class="btn btn-primary btn-sm" id="copyScript" disabled style="opacity:.5">Copy code</button>
+        </div>
+        <pre class="code" style="height:250px"><code id="quickCode"></code></pre>
+        <p class="muted" id="quickStatus" aria-live="polite" style="margin:10px 0 0">Start typing and your code appears here.</p>
+      </div>
     </div>
   </section>
 
@@ -169,23 +195,23 @@
     <p class="center muted" style="max-width:640px;margin:0 auto 26px">Practical guides on schema markup, JSON-LD and rich results — new posts from the team behind the tools.</p>
     <div class="grid blog-grid">
       <!-- BLOG:START -->
-      <a class="card blog-card" href="/blog/contact-page-schema/">
-        <img class="blog-card-cover" src="/assets/img/blog/contact-page-schema.jpeg" alt="Contact Page Schema: How to Add ContactPage Structured Data" loading="lazy">
-        <h3>Contact Page Schema: How to Add ContactPage Structured Data</h3>
-        <p class="blog-card-meta">September 25, 2026 · seoschemamarkup-admin</p>
-        <p>Contact Page Schema helps search engines understand your contact page. Learn the right schema types, properties, JSON-LD setup, and validation.</p>
+      <a class="card blog-card" href="/blog/article-schema-datemodified-google-freshness-update/">
+        <img class="blog-card-cover" src="/assets/img/blog/article-schema-datemodified-google-freshness-update.jpeg" alt="How to Update Article Schema Without Hurting SEO" loading="lazy">
+        <h3>How to Update Article Schema Without Hurting SEO</h3>
+        <p class="blog-card-meta">December 30, 2026 · seoschemamarkup-admin</p>
+        <p>Learn when to update Article schema dateModified, avoid fake freshness, use ISO 8601 correctly, and validate JSON-LD with our free tool.</p>
       </a>
-      <a class="card blog-card" href="/blog/recipe-schema/">
-        <img class="blog-card-cover" src="/assets/img/blog/recipe-schema.jpeg" alt="Recipe Schema: A Complete Guide to Recipe Structured Data" loading="lazy">
-        <h3>Recipe Schema: A Complete Guide to Recipe Structured Data</h3>
-        <p class="blog-card-meta">September 25, 2026 · seoschemamarkup-admin</p>
-        <p>Recipe Schema helps Google understand your recipes with ingredients, ratings, cooking times, and more. Learn how to add and validate recipe markup.</p>
+      <a class="card blog-card" href="/blog/top-5-affordable-seo-services-companies-in-queens-new-york/">
+        <img class="blog-card-cover" src="/assets/img/blog/top-5-affordable-seo-services-companies-in-queens-new-york.jpeg" alt="Top 5 Affordable SEO Services Companies in Queens, New York" loading="lazy">
+        <h3>Top 5 Affordable SEO Services Companies in Queens, New York</h3>
+        <p class="blog-card-meta">December 28, 2026 · seoschemamarkup-admin</p>
+        <p>Discover 5 affordable SEO services companies in Queens, NY. Compare SEO providers, pricing, local SEO strategies, and AI search optimization.</p>
       </a>
-      <a class="card blog-card" href="/blog/service-schema/">
-        <img class="blog-card-cover" src="/assets/img/blog/service-schema-seo-schema-markup.jpeg" alt="Service Schema: How It Works &amp; How to Add It in 2026" loading="lazy">
-        <h3>Service Schema: How It Works &amp; How to Add It in 2026</h3>
-        <p class="blog-card-meta">September 18, 2026 · seoschemamarkup-admin</p>
-        <p>Learn how service schema works, which properties to use, how to add Service JSON-LD, and how to validate structured data for better search visibility.</p>
+      <a class="card blog-card" href="/blog/fix-missing-ratingcount-reviewcount/">
+        <img class="blog-card-cover" src="/assets/img/blog/fix-missing-ratingcount-reviewcount.jpeg" alt="How to Fix Missing Field “ratingCount” or “reviewCount” in AggregateRating Schema" loading="lazy">
+        <h3>How to Fix Missing Field “ratingCount” or “reviewCount” in AggregateRating Schema</h3>
+        <p class="blog-card-meta">December 24, 2026 · seoschemamarkup-admin</p>
+        <p>Fix missing ratingCount or reviewCount errors in AggregateRating schema with working JSON-LD examples, WordPress and Shopify fixes, and validation steps.</p>
       </a>
       <!-- BLOG:END -->
     </div>
@@ -213,11 +239,8 @@
         <div class="footer-badges">
           <span class="footer-badges-label">Featured on</span>
           <div class="footer-badge-row">
-            <a href="https://thesaasdir.com/product/your-product?ref=badge" rel="dofollow" class="footer-badge">
-              <img src="https://thesaasdir.com/badge/your-product.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
-            </a>
-            <a href="https://fazier.com" target="_blank" rel="noopener" class="footer-badge">
-              <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&amp;theme=light" alt="Featured on Fazier" width="186" height="44" loading="lazy" decoding="async">
+            <a href="https://thesaasdir.com/product/seo-schema-markup/" rel="dofollow" class="footer-badge">
+              <img src="https://thesaasdir.com/badge/seo-schema-markup.svg" alt="Featured on TheSaaSDir" width="160" height="44" loading="lazy" decoding="async">
             </a>
             <a href="https://startupfa.me/s/seo-schema-markup?utm_source=seoschemamarkup.com" target="_blank" rel="noopener" class="footer-badge">
               <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="SEO Schema Markup - Featured on Startup Fame" width="224" height="36" loading="lazy" decoding="async">
@@ -264,15 +287,12 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 SEO Schema Markup · MIT License</span>
+      <span>© 2027 SEO Schema Markup · MIT License</span>
       <span>Made with care by <a href="https://websensepro.com">WebSensePro</a></span>
     </div>
   </div>
 </footer>
 
-<script type="module">
-  import { boot } from '/assets/js/shared.js';
-  boot();
-</script>
+<script type="module" src="/assets/js/home-generator.js"></script>
 </body>
 </html>
