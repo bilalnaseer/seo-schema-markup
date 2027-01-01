@@ -63,7 +63,7 @@ function footer() {
     <div class="footer-grid">
       <div>
         <a class="brand" href="/" style="margin-bottom:12px">${LOGO} SEO Schema Markup</a>
-        <p class="footer-about">Free, open-source JSON-LD schema generators and a validator. Built by <a href="https://websensepro.com">WebSensePro</a>.</p>
+        <p class="footer-about">Free, open-source JSON-LD schema generators and a validator. Built by <a href="https://websensepro.com/?utm_source=seoschemamarkup.com&amp;utm_medium=referral&amp;utm_campaign=footer">WebSensePro</a>.</p>
         <div class="footer-badges">
           <span class="footer-badges-label">Featured on</span>
           <div class="footer-badge-row">
@@ -108,7 +108,7 @@ function footer() {
         <ul>
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/schema-markup-validator/">Schema Validator</a></li>
-          <li><a href="https://websensepro.com">WebSensePro Agency</a></li>
+          <li><a href="https://websensepro.com/?utm_source=seoschemamarkup.com&amp;utm_medium=referral&amp;utm_campaign=footer">WebSensePro Agency</a></li>
           <li><a href="https://m.youtube.com/websensepro">YouTube Channel</a></li>
           <li><a href="https://github.com/bilalnaseer/seo-schema-markup">GitHub Repo</a></li>
         </ul>
@@ -116,7 +116,7 @@ function footer() {
     </div>
     <div class="footer-bottom">
       <span>© 2027 SEO Schema Markup · MIT License</span>
-      <span>Made with care by <a href="https://websensepro.com">WebSensePro</a></span>
+      <span>Made with care by <a href="https://websensepro.com/?utm_source=seoschemamarkup.com&amp;utm_medium=referral&amp;utm_campaign=footer">WebSensePro</a></span>
     </div>
   </div>
 </footer>`;

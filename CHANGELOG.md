@@ -6,6 +6,9 @@ All notable changes to this project. Newest first. Agents: **append an entry her
 
 ## [Unreleased]
 
+### Changed
+- WebSensePro links in the footer carry UTM parameters (`utm_source=seoschemamarkup.com`, `utm_medium=referral`, `utm_campaign=footer`), 2027-01-01.
+
 ### Added
 - **Quick generator at the top of the homepage, 2027-01-01** (`assets/js/home-generator.js`): Local Business, Product, Article, Organization. New GA4 event `home_generator_start`.
 
